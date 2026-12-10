@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+chromadb
+pypdf
+rank-bm25
+tiktoken
